@@ -1,0 +1,39 @@
+# Web framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+
+# LangChain core
+langchain>=0.3.14
+langchain-core>=0.3.30
+langgraph>=0.2.60
+
+# LLM providers
+langchain-google-genai>=2.0.8
+langchain-openai>=0.3.0
+
+# Vector store
+langchain-pinecone>=0.2.3
+pinecone-client>=5.0.1
+
+# Text splitting
+langchain-text-splitters>=1.1.0
+
+# Document parsing
+pypdf>=5.1.0
+python-docx>=1.1.2
+pymupdf>=1.27.0
+
+# OCR
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# Config
+python-dotenv>=1.0.1
+pydantic-settings>=2.7.0
+
+# Export formats
+fpdf2>=2.8.0
+markdown2>=2.5.0
+
+# Web search
+tavily-python>=0.5.0

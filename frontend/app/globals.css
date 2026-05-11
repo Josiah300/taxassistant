@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  /* Modern Professional Color Palette for TaxAssistant */
+  --color-primary-bg: #0A1628;        /* Deep navy-blue background */
+  --color-secondary-bg: #1E293B;      /* Slate-gray panels */
+  --color-accent: #06B6D4;            /* Professional teal */
+  --color-accent-hover: #0891B2;      /* Darker teal on hover */
+  --color-success: #10B981;           /* Emerald for citations */
+  --color-warning: #F59E0B;           /* Amber for warnings */
+  --color-text-primary: #F8FAFC;      /* Soft white */
+  --color-text-secondary: #CBD5E1;    /* Light gray */
+  --color-text-muted: #64748B;        /* Muted gray */
+  --color-border: #334155;            /* Border gray */
+}
+
+body {
+  background: var(--color-primary-bg);
+  color: var(--color-text-primary);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
